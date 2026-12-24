@@ -1,0 +1,10 @@
+{
+  "Test accuracy": 0.965,
+  "Macro F1": 0.9650219393664782,
+  "Detection sensitivity": 0.9604651162790697,
+  "Detection specificity": 1.0,
+  "CAM pointing game": 0.2686046511627907,
+  "CAM energy inside tumor": 0.09359715133905411,
+  "threshold": 0.9311085343360901,
+  "temperature": 0.5988368945405482
+}
